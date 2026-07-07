@@ -23,6 +23,19 @@ Most people know me for my work on the [**Android-Kernel-Tutorials**](https://gi
 
 ---
 
+### 💼 Need a Custom Kernel?
+
+Whether you need:
+- **Kernel-based rooting** (KernelSU, APatch for Samsung devices, etc.)
+- **Linux container support**: [Droidspaces](https://github.com/ravindu644/Droidspaces-OSS), LXC, Docker support on Android
+- **Kali NetHunter integration** to transform your device into a powerful security toolkit
+
+I offer professional custom kernel development services on Fiverr!
+
+[![Hire me on Fiverr](https://img.shields.io/badge/Hire_Me_on-Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/s/BRLBgyl)
+
+---
+
 ### 📫 Connect With Me:
 
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ravindu644)
